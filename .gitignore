@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+backend/certificates/private.pem
+
+# Python virtual environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+build/
+
+# JVM crash logs
+hs_err_pid*.log
