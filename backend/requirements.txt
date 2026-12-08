@@ -4,3 +4,4 @@ sqlalchemy
 psycopg2-binary
 pydantic>=2
 python-dotenv
+psycopg[binary]
